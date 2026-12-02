@@ -22,7 +22,7 @@ jobs:
       - name: Validate registry, SKILL.md and index
         run: node skills/considered/scripts/considered.mjs check
       - name: Unit tests
-        run: node --test tests/considered.test.mjsconsidered.test.mjs
+        run: node --test tests/considered.test.mjs
       - name: JSON files parse
         run: |
           for f in $(git ls-files '*.json'); do node -e "JSON.parse(require('fs').readFileSync('$f','utf8'))" || exit 1; done
