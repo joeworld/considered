@@ -1,0 +1,23 @@
+{
+  "collection": "marketingskills",
+  "kind": "skill",
+  "id": "marketingskills/lead-magnets",
+  "invoke": "model",
+  "stages": [
+    "launch"
+  ],
+  "summary": "Lead magnets and gating decisions.",
+  "use_when": [
+    "Capturing emails before a product is ready or for B2B nurture"
+  ],
+  "context": {
+    "reads": [
+      ".agents/product-marketing.md"
+    ]
+  },
+  "requires": [
+    "marketingskills/product-marketing"
+  ],
+  "skill": "lead-magnets",
+  "command": "/lead-magnets"
+}

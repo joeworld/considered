@@ -1,0 +1,26 @@
+{
+  "collection": "marketingskills",
+  "kind": "skill",
+  "id": "marketingskills/conversion-tracking",
+  "invoke": "model",
+  "stages": [
+    "launch"
+  ],
+  "summary": "Conversion tracking for ad platforms: pixels, CAPI, Enhanced Conversions, offline imports.",
+  "use_when": [
+    "Running paid ads that need conversion data"
+  ],
+  "avoid_when": [
+    "No paid acquisition planned"
+  ],
+  "context": {
+    "reads": [
+      ".agents/product-marketing.md"
+    ]
+  },
+  "requires": [
+    "marketingskills/product-marketing"
+  ],
+  "skill": "conversion-tracking",
+  "command": "/conversion-tracking"
+}

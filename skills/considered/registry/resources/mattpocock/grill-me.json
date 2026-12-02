@@ -1,0 +1,19 @@
+{
+  "collection": "mattpocock",
+  "kind": "skill",
+  "id": "mattpocock/grill-me",
+  "invoke": "user",
+  "stages": [
+    "problem",
+    "requirements"
+  ],
+  "summary": "Relentless interview to sharpen a plan or idea until every branch is resolved, with no docs side effects.",
+  "use_when": [
+    "Stress-testing a product idea, business plan or decision that is not yet in code"
+  ],
+  "avoid_when": [
+    "Engineering work in a repo where a glossary and ADRs are wanted (use grill-with-docs)"
+  ],
+  "command": "/grill-me",
+  "skill": "grill-me"
+}

@@ -1,0 +1,25 @@
+{
+  "collection": "marketingskills",
+  "kind": "skill",
+  "id": "marketingskills/site-architecture",
+  "invoke": "model",
+  "stages": [
+    "position",
+    "design-system",
+    "launch"
+  ],
+  "summary": "Website hierarchy, navigation, URL structure and internal linking.",
+  "use_when": [
+    "Planning or restructuring the marketing site"
+  ],
+  "context": {
+    "reads": [
+      ".agents/product-marketing.md"
+    ]
+  },
+  "requires": [
+    "marketingskills/product-marketing"
+  ],
+  "skill": "site-architecture",
+  "command": "/site-architecture"
+}

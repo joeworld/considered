@@ -1,0 +1,11 @@
+{
+  "name": "considered",
+  "version": "0.1.0",
+  "description": "Orchestrates product development: finds what a project is missing, coordinates specialist skills with consent, and keeps a version-controlled knowledge base any agent can resume from.",
+  "author": { "name": "Joseph O. Ojo", "url": "https://github.com/joeworld" },
+  "homepage": "https://github.com/joeworld/considered",
+  "repository": "https://github.com/joeworld/considered",
+  "license": "MIT",
+  "keywords": ["orchestration", "product", "design", "architecture", "marketing", "quality", "agent-skills"],
+  "skills": "./skills"
+}

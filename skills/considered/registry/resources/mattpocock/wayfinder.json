@@ -1,0 +1,24 @@
+{
+  "collection": "mattpocock",
+  "kind": "skill",
+  "id": "mattpocock/wayfinder",
+  "invoke": "user",
+  "stages": [
+    "requirements",
+    "architecture"
+  ],
+  "summary": "Plans work too large for one agent session as a map of decision tickets on the issue tracker, resolved one at a time.",
+  "use_when": [
+    "A large initiative with many unresolved decisions",
+    "Work that will span many sessions or agents"
+  ],
+  "avoid_when": [
+    "A feature that fits one spec (use to-spec)",
+    "Prototypes and spikes"
+  ],
+  "requires": [
+    "mattpocock/setup-matt-pocock-skills"
+  ],
+  "command": "/wayfinder",
+  "skill": "wayfinder"
+}

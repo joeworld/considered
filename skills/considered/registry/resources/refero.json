@@ -1,0 +1,33 @@
+{
+  "id": "refero",
+  "name": "Refero",
+  "kind": "design-platform",
+  "summary": "Curated references of high-quality web and app UI, landing pages and visual styles.",
+  "source": {
+    "url": "https://refero.design/",
+    "license": "Proprietary service",
+    "maintainer": "Refero",
+    "trust": "vendor",
+    "verified": "2026-12-02"
+  },
+  "stages": [
+    "design-research"
+  ],
+  "invoke": "n/a",
+  "use_when": [
+    "Setting visual direction: typography, colour, layout style",
+    "Landing pages and marketing sites"
+  ],
+  "avoid_when": [
+    "Complex enterprise flows (Nicelydone or Mobbin show more depth)"
+  ],
+  "requires": [
+    "A browser; an account for full access (check current plans)",
+    "The user's consent before opening it"
+  ],
+  "outputs": "Links or screenshots the user selects, which the agent analyses into principles in DESIGN.md.",
+  "notes": [
+    "Good for comparing visual treatments of the same pattern.",
+    "Store links and extracted principles in the repo, not the platform's images."
+  ]
+}

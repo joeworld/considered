@@ -1,0 +1,46 @@
+{
+  "id": "motion",
+  "name": "Motion",
+  "kind": "library",
+  "summary": "Animation library for React, JavaScript and Vue (formerly Framer Motion): presence and exit animations, layout and shared-element animations, gestures, springs.",
+  "source": {
+    "url": "https://motion.dev/",
+    "license": "MIT",
+    "maintainer": "Motion",
+    "trust": "established",
+    "verified": "2026-12-02"
+  },
+  "stages": [
+    "design-system",
+    "build"
+  ],
+  "invoke": "n/a",
+  "use_when": [
+    "React or Vue apps needing enter/exit, layout or gesture animation",
+    "Projects already using framer-motion"
+  ],
+  "avoid_when": [
+    "Effects CSS can do alone",
+    "Complex scroll-driven timelines (consider gsap)"
+  ],
+  "install": {
+    "other": {
+      "commands": [
+        "npm install motion"
+      ]
+    }
+  },
+  "detect": {
+    "packages": [
+      "motion",
+      "framer-motion"
+    ]
+  },
+  "alternatives": [
+    "gsap",
+    "css-native-motion"
+  ],
+  "notes": [
+    "framer-motion is the old package name; migrate imports to motion/react rather than installing both."
+  ]
+}

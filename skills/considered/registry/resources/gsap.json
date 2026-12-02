@@ -1,0 +1,45 @@
+{
+  "id": "gsap",
+  "name": "GSAP",
+  "kind": "library",
+  "summary": "Timeline animation engine with ScrollTrigger, SVG and text plugins; framework-agnostic.",
+  "source": {
+    "url": "https://gsap.com/",
+    "license": "GSAP standard no-charge licence",
+    "maintainer": "GSAP",
+    "trust": "established",
+    "verified": "2026-12-02"
+  },
+  "stages": [
+    "design-system",
+    "build"
+  ],
+  "invoke": "n/a",
+  "use_when": [
+    "Scroll-driven storytelling and marketing pages",
+    "Complex coordinated timelines",
+    "Non-React stacks needing powerful animation"
+  ],
+  "avoid_when": [
+    "Simple UI state transitions in React (motion is lighter to reason about)"
+  ],
+  "install": {
+    "other": {
+      "commands": [
+        "npm install gsap",
+        "npm install @gsap/react  # React hook"
+      ]
+    }
+  },
+  "detect": {
+    "packages": [
+      "gsap"
+    ]
+  },
+  "alternatives": [
+    "motion"
+  ],
+  "notes": [
+    "Free including plugins, under GSAP's own licence rather than an OSI licence; check it suits the project."
+  ]
+}

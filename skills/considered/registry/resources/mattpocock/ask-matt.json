@@ -1,0 +1,18 @@
+{
+  "collection": "mattpocock",
+  "kind": "skill",
+  "id": "mattpocock/ask-matt",
+  "invoke": "user",
+  "stages": [
+    "discover"
+  ],
+  "summary": "Router over Matt Pocock's skills: asks which flow fits the situation.",
+  "use_when": [
+    "The user wants Matt Pocock's own guidance on which of his skills to use"
+  ],
+  "avoid_when": [
+    "Considered already routes between skills; use only on request"
+  ],
+  "command": "/ask-matt",
+  "skill": "ask-matt"
+}

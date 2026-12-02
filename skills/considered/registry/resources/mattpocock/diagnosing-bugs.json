@@ -1,0 +1,17 @@
+{
+  "collection": "mattpocock",
+  "kind": "skill",
+  "id": "mattpocock/diagnosing-bugs",
+  "invoke": "model",
+  "stages": [
+    "build",
+    "verify"
+  ],
+  "summary": "Disciplined diagnosis loop: reproduce, minimise, hypothesise, instrument, fix, regression-test.",
+  "use_when": [
+    "Hard bugs, flaky behaviour or performance regressions",
+    "Earlier fix attempts failed"
+  ],
+  "command": "/diagnosing-bugs",
+  "skill": "diagnosing-bugs"
+}

@@ -1,0 +1,23 @@
+{
+  "collection": "marketingskills",
+  "kind": "skill",
+  "id": "marketingskills/schema",
+  "invoke": "model",
+  "stages": [
+    "launch"
+  ],
+  "summary": "Adds and validates JSON-LD schema markup and rich result eligibility.",
+  "use_when": [
+    "Marketing or content pages need structured data"
+  ],
+  "context": {
+    "reads": [
+      ".agents/product-marketing.md"
+    ]
+  },
+  "requires": [
+    "marketingskills/product-marketing"
+  ],
+  "skill": "schema",
+  "command": "/schema"
+}

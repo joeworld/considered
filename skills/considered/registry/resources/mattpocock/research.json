@@ -1,0 +1,16 @@
+{
+  "collection": "mattpocock",
+  "kind": "skill",
+  "id": "mattpocock/research",
+  "invoke": "model",
+  "stages": [
+    "problem",
+    "architecture"
+  ],
+  "summary": "Investigates a question against high-trust primary sources and writes a cited Markdown file into the repo.",
+  "use_when": [
+    "Facts about an API, library, standard, regulation or market are needed before deciding"
+  ],
+  "command": "/research",
+  "skill": "research"
+}

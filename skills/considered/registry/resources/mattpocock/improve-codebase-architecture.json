@@ -1,0 +1,20 @@
+{
+  "collection": "mattpocock",
+  "kind": "skill",
+  "id": "mattpocock/improve-codebase-architecture",
+  "invoke": "user",
+  "stages": [
+    "architecture",
+    "launch"
+  ],
+  "summary": "Surveys a codebase for deepening opportunities, reports them, then grills through the one you pick.",
+  "use_when": [
+    "An existing codebase has grown hard to change",
+    "Periodic health check every few days or weeks"
+  ],
+  "avoid_when": [
+    "Empty or brand-new projects"
+  ],
+  "command": "/improve-codebase-architecture",
+  "skill": "improve-codebase-architecture"
+}

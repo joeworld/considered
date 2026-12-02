@@ -1,0 +1,23 @@
+{
+  "collection": "marketingskills",
+  "kind": "skill",
+  "id": "marketingskills/co-marketing",
+  "invoke": "model",
+  "stages": [
+    "launch"
+  ],
+  "summary": "Co-marketing partners and joint campaigns.",
+  "use_when": [
+    "Integration partners or adjacent products share the audience"
+  ],
+  "context": {
+    "reads": [
+      ".agents/product-marketing.md"
+    ]
+  },
+  "requires": [
+    "marketingskills/product-marketing"
+  ],
+  "skill": "co-marketing",
+  "command": "/co-marketing"
+}

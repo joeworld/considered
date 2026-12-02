@@ -1,0 +1,18 @@
+{
+  "collection": "mattpocock",
+  "kind": "skill",
+  "id": "mattpocock/handoff",
+  "invoke": "user",
+  "stages": [
+    "build"
+  ],
+  "summary": "Compacts the current conversation into a handoff document for another agent.",
+  "use_when": [
+    "A session ends mid-task and another session or agent will continue"
+  ],
+  "avoid_when": [
+    "Durable decisions (those belong in the project files)"
+  ],
+  "command": "/handoff",
+  "skill": "handoff"
+}

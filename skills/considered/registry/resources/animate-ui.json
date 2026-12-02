@@ -1,0 +1,49 @@
+{
+  "id": "animate-ui",
+  "name": "Animate UI",
+  "kind": "library",
+  "summary": "Animated drop-in primitives for Radix UI, Base UI and React Aria, plus components, distributed through the shadcn CLI. Ships its own agent skill.",
+  "source": {
+    "url": "https://animate-ui.com/",
+    "license": "MIT with Commons Clause",
+    "maintainer": "Animate UI",
+    "trust": "established",
+    "verified": "2026-12-02"
+  },
+  "stages": [
+    "design-system",
+    "build"
+  ],
+  "invoke": "n/a",
+  "use_when": [
+    "shadcn/ui projects that want existing components animated consistently",
+    "React or Vue apps on Radix, Base UI, React Aria or reka-ui"
+  ],
+  "avoid_when": [
+    "Reselling the components themselves (Commons Clause)",
+    "Projects not using those primitives"
+  ],
+  "install": {
+    "other": {
+      "commands": [
+        "npx shadcn@latest add @animate-ui/<component>",
+        "npx @animate-ui/cli@latest animate all",
+        "npx skills add imskyleen/animate-ui  # optional agent skill"
+      ]
+    }
+  },
+  "detect": {
+    "packages": [
+      "@animate-ui/react",
+      "@animate-ui/vue"
+    ]
+  },
+  "requires": [
+    "React or Vue",
+    "Tailwind CSS",
+    "motion"
+  ],
+  "alternatives": [
+    "motion-primitives"
+  ]
+}

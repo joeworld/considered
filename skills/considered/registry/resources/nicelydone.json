@@ -1,0 +1,32 @@
+{
+  "id": "nicelydone",
+  "name": "Nicelydone",
+  "kind": "design-platform",
+  "summary": "Library of SaaS apps, dashboards, admin and enterprise interfaces, organised by product and flow.",
+  "source": {
+    "url": "https://nicelydone.club/library/apps",
+    "license": "Proprietary service",
+    "maintainer": "Nicelydone",
+    "trust": "vendor",
+    "verified": "2026-12-02"
+  },
+  "stages": [
+    "design-research"
+  ],
+  "invoke": "n/a",
+  "use_when": [
+    "Dashboards, data tables, admin panels, B2B SaaS settings and complex workflows"
+  ],
+  "avoid_when": [
+    "Consumer mobile apps"
+  ],
+  "requires": [
+    "A browser; an account for full access (check current plans)",
+    "The user's consent before opening it"
+  ],
+  "outputs": "Links or screenshots the user selects, which the agent analyses into principles in DESIGN.md.",
+  "notes": [
+    "Look at how products handle density, tables, filters and empty states.",
+    "Store links and extracted principles in the repo, not the platform's images."
+  ]
+}

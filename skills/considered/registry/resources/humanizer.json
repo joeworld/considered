@@ -1,0 +1,63 @@
+{
+  "id": "humanizer",
+  "name": "Humanizer",
+  "kind": "skill",
+  "summary": "Rewrites AI-sounding text so it reads like a person wrote it, without changing what it says.",
+  "source": {
+    "url": "https://github.com/blader/humanizer",
+    "repo": "blader/humanizer",
+    "license": "MIT",
+    "maintainer": "blader",
+    "trust": "established",
+    "verified": "2026-12-02"
+  },
+  "stages": [
+    "position",
+    "launch",
+    "verify",
+    "build",
+    "design-system"
+  ],
+  "invoke": "model",
+  "command": "/humanizer",
+  "use_when": [
+    "Customer-facing copy, docs, READMEs, release notes, PR descriptions, emails, UI text",
+    "The writing gate"
+  ],
+  "avoid_when": [
+    "Code, commit subjects, terse agent instructions",
+    "Text that is already informal and human"
+  ],
+  "install": {
+    "claude-code": {
+      "recommended": true,
+      "commands": [
+        "npx skills add blader/humanizer -g -a claude-code"
+      ],
+      "notes": "Or the plugin: claude plugin marketplace add blader/humanizer, then claude plugin install humanizer@humanizer (Claude Code 2.1.142+)."
+    },
+    "codex": {
+      "recommended": true,
+      "commands": [
+        "npx skills add blader/humanizer -g -a codex"
+      ]
+    },
+    "other": {
+      "commands": [
+        "npx skills add blader/humanizer -g -a '*'"
+      ]
+    }
+  },
+  "detect": {
+    "skills": [
+      "humanizer"
+    ],
+    "plugins": [
+      "humanizer"
+    ]
+  },
+  "outputs": "Rewritten text. In file mode it edits prose in place and leaves code, paths and links alone; in embedded mode it returns only the final text.",
+  "notes": [
+    "Ships a validation script for its own package only; nothing that touches the network."
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "collection": "marketingskills",
+  "kind": "skill",
+  "id": "marketingskills/events",
+  "invoke": "model",
+  "stages": [
+    "launch"
+  ],
+  "summary": "Webinars, conferences, booths and meetups, and turning them into pipeline.",
+  "use_when": [
+    "Events are a realistic channel for the audience"
+  ],
+  "context": {
+    "reads": [
+      ".agents/product-marketing.md"
+    ]
+  },
+  "requires": [
+    "marketingskills/product-marketing"
+  ],
+  "skill": "events",
+  "command": "/events"
+}

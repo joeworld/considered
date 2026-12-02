@@ -1,0 +1,26 @@
+{
+  "collection": "marketingskills",
+  "kind": "skill",
+  "id": "marketingskills/revops",
+  "invoke": "model",
+  "stages": [
+    "launch"
+  ],
+  "summary": "Lifecycle stages, lead scoring, routing and CRM automation.",
+  "use_when": [
+    "Sales and marketing hand off leads"
+  ],
+  "avoid_when": [
+    "Self-serve products without a sales team"
+  ],
+  "context": {
+    "reads": [
+      ".agents/product-marketing.md"
+    ]
+  },
+  "requires": [
+    "marketingskills/product-marketing"
+  ],
+  "skill": "revops",
+  "command": "/revops"
+}

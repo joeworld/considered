@@ -1,0 +1,42 @@
+{
+  "id": "css-native-motion",
+  "name": "CSS transitions and View Transitions",
+  "kind": "library",
+  "summary": "Platform motion with no dependency: CSS transitions and animations, the View Transitions API, scroll-driven animations.",
+  "source": {
+    "url": "https://developer.mozilla.org/docs/Web/API/View_Transition_API",
+    "license": "Web standard",
+    "maintainer": "CSS transitions and View Transitions",
+    "trust": "established",
+    "verified": "2026-12-02"
+  },
+  "stages": [
+    "design-system",
+    "build"
+  ],
+  "invoke": "n/a",
+  "use_when": [
+    "Hover, press, open and close feedback",
+    "Page transitions in frameworks that support view transitions",
+    "Any project where a library is not clearly needed"
+  ],
+  "avoid_when": [
+    "Exit animations driven by React state, gestures and layout animations (use motion)"
+  ],
+  "install": {
+    "other": {
+      "commands": [
+        "No install"
+      ]
+    }
+  },
+  "detect": {
+    "packages": []
+  },
+  "alternatives": [
+    "motion"
+  ],
+  "notes": [
+    "Support for scroll-driven animations (animation-timeline) and cross-document view transitions varies by browser; Firefox has lagged behind Chromium and Safari. Check caniuse.com against the project's targets and keep a no-animation fallback."
+  ]
+}

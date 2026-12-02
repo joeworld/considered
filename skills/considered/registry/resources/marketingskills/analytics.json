@@ -1,0 +1,25 @@
+{
+  "collection": "marketingskills",
+  "kind": "skill",
+  "id": "marketingskills/analytics",
+  "invoke": "model",
+  "stages": [
+    "verify",
+    "launch"
+  ],
+  "summary": "Tracking plans, event naming, GA4, GTM, Mixpanel, PostHog, UTMs; checks metric calculations.",
+  "use_when": [
+    "Success signals need measuring",
+    "Before launch, to set up tracking"
+  ],
+  "context": {
+    "reads": [
+      ".agents/product-marketing.md"
+    ]
+  },
+  "requires": [
+    "marketingskills/product-marketing"
+  ],
+  "skill": "analytics",
+  "command": "/analytics"
+}

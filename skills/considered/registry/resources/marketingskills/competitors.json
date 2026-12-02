@@ -1,0 +1,27 @@
+{
+  "collection": "marketingskills",
+  "kind": "skill",
+  "id": "marketingskills/competitors",
+  "invoke": "model",
+  "stages": [
+    "position",
+    "launch"
+  ],
+  "summary": "Comparison and alternative pages (X vs Y, X alternatives) with fair claims.",
+  "use_when": [
+    "Building comparison pages for the marketing site"
+  ],
+  "avoid_when": [
+    "Researching competitors (use competitor-profiling)"
+  ],
+  "context": {
+    "reads": [
+      ".agents/product-marketing.md"
+    ]
+  },
+  "requires": [
+    "marketingskills/product-marketing"
+  ],
+  "skill": "competitors",
+  "command": "/competitors"
+}

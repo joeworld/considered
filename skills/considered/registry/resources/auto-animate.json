@@ -1,0 +1,40 @@
+{
+  "id": "auto-animate",
+  "name": "AutoAnimate",
+  "kind": "library",
+  "summary": "One-line automatic animations for elements added, removed or moved in a parent.",
+  "source": {
+    "url": "https://auto-animate.formkit.com/",
+    "license": "MIT",
+    "maintainer": "AutoAnimate",
+    "trust": "established",
+    "verified": "2026-12-02"
+  },
+  "stages": [
+    "design-system",
+    "build"
+  ],
+  "invoke": "n/a",
+  "use_when": [
+    "Lists and dashboards where items appear, disappear and reorder",
+    "Prototypes that need some polish quickly"
+  ],
+  "avoid_when": [
+    "Choreographed or branded motion"
+  ],
+  "install": {
+    "other": {
+      "commands": [
+        "npm install @formkit/auto-animate"
+      ]
+    }
+  },
+  "detect": {
+    "packages": [
+      "@formkit/auto-animate"
+    ]
+  },
+  "alternatives": [
+    "motion"
+  ]
+}

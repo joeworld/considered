@@ -1,0 +1,25 @@
+{
+  "collection": "marketingskills",
+  "kind": "skill",
+  "id": "marketingskills/onboarding",
+  "invoke": "model",
+  "stages": [
+    "design-system",
+    "launch"
+  ],
+  "summary": "First-run experience, activation, aha moments, checklists, empty states, time to value.",
+  "use_when": [
+    "Designing the first session",
+    "New users do not stick"
+  ],
+  "context": {
+    "reads": [
+      ".agents/product-marketing.md"
+    ]
+  },
+  "requires": [
+    "marketingskills/product-marketing"
+  ],
+  "skill": "onboarding",
+  "command": "/onboarding"
+}

@@ -1,0 +1,19 @@
+{
+  "collection": "mattpocock",
+  "kind": "skill",
+  "id": "mattpocock/tdd",
+  "invoke": "model",
+  "stages": [
+    "build"
+  ],
+  "summary": "Test-driven development with red-green-refactor, one vertical slice at a time.",
+  "use_when": [
+    "Building features or fixing bugs where behaviour can be tested",
+    "The user mentions test-first or red-green-refactor"
+  ],
+  "avoid_when": [
+    "Throwaway spikes"
+  ],
+  "command": "/tdd",
+  "skill": "tdd"
+}

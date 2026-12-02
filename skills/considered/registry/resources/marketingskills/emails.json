@@ -1,0 +1,26 @@
+{
+  "collection": "marketingskills",
+  "kind": "skill",
+  "id": "marketingskills/emails",
+  "invoke": "model",
+  "stages": [
+    "launch"
+  ],
+  "summary": "Automated email sequences: welcome, onboarding, nurture, win-back.",
+  "use_when": [
+    "Lifecycle email for signups or customers"
+  ],
+  "avoid_when": [
+    "Cold outreach (use cold-email)"
+  ],
+  "context": {
+    "reads": [
+      ".agents/product-marketing.md"
+    ]
+  },
+  "requires": [
+    "marketingskills/product-marketing"
+  ],
+  "skill": "emails",
+  "command": "/emails"
+}

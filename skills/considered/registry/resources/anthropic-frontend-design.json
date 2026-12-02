@@ -1,0 +1,57 @@
+{
+  "id": "anthropic-frontend-design",
+  "name": "Frontend Design (Anthropic)",
+  "kind": "skill",
+  "summary": "Guidance for distinctive, intentional visual design when building or reshaping UI, so it does not read as a template.",
+  "source": {
+    "url": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
+    "repo": "anthropics/skills",
+    "license": "Apache-2.0",
+    "maintainer": "Anthropic",
+    "trust": "established",
+    "verified": "2026-12-02"
+  },
+  "stages": [
+    "design-system",
+    "design-research",
+    "build"
+  ],
+  "invoke": "model",
+  "command": "/frontend-design",
+  "use_when": [
+    "Building new screens or components once a direction exists",
+    "Reshaping an interface that looks generic"
+  ],
+  "avoid_when": [
+    "No agreed direction yet (do design-research first)",
+    "Small fixes inside an established design system"
+  ],
+  "install": {
+    "claude-code": {
+      "recommended": true,
+      "commands": [
+        "npx skills add anthropics/skills --skill frontend-design -a claude-code"
+      ],
+      "notes": "The plugin route (example-skills@anthropic-agent-skills) installs many unrelated example skills."
+    },
+    "codex": {
+      "recommended": true,
+      "commands": [
+        "npx skills add anthropics/skills --skill frontend-design -a codex"
+      ]
+    }
+  },
+  "detect": {
+    "skills": [
+      "frontend-design"
+    ]
+  },
+  "context": {
+    "reads": [
+      "DESIGN.md"
+    ]
+  },
+  "notes": [
+    "Give it the principles from DESIGN.md so it builds to this product's direction rather than its own taste."
+  ]
+}

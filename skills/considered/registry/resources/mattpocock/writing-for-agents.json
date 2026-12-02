@@ -1,0 +1,16 @@
+{
+  "collection": "mattpocock",
+  "kind": "skill",
+  "id": "mattpocock/writing-for-agents",
+  "invoke": "model",
+  "stages": [
+    "discover",
+    "build"
+  ],
+  "summary": "How to write skills, AGENTS.md and CLAUDE.md so agents use them.",
+  "use_when": [
+    "Creating or editing AGENTS.md, CLAUDE.md or a project skill"
+  ],
+  "command": "/writing-for-agents",
+  "skill": "writing-for-agents"
+}

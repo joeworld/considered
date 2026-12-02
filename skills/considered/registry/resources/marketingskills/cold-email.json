@@ -1,0 +1,23 @@
+{
+  "collection": "marketingskills",
+  "kind": "skill",
+  "id": "marketingskills/cold-email",
+  "invoke": "model",
+  "stages": [
+    "launch"
+  ],
+  "summary": "B2B cold outbound: emails, follow-ups, sending domains, deliverability, cadences.",
+  "use_when": [
+    "Sales-led B2B products doing outbound"
+  ],
+  "context": {
+    "reads": [
+      ".agents/product-marketing.md"
+    ]
+  },
+  "requires": [
+    "marketingskills/product-marketing"
+  ],
+  "skill": "cold-email",
+  "command": "/cold-email"
+}

@@ -1,0 +1,18 @@
+{
+  "collection": "mattpocock",
+  "kind": "skill",
+  "id": "mattpocock/grilling",
+  "invoke": "model",
+  "stages": [
+    "problem",
+    "requirements",
+    "architecture"
+  ],
+  "summary": "The reusable interview primitive behind the grill skills; the model can start it.",
+  "use_when": [
+    "You need to question the user in depth and cannot hand them a command",
+    "Another workflow needs a structured interview step"
+  ],
+  "command": "/grilling",
+  "skill": "grilling"
+}

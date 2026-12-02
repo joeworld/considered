@@ -1,0 +1,21 @@
+{
+  "collection": "mattpocock",
+  "kind": "skill",
+  "id": "mattpocock/implement",
+  "invoke": "user",
+  "stages": [
+    "build"
+  ],
+  "summary": "Builds the work in a spec or tickets, driving tdd at agreed seams and finishing with code-review.",
+  "use_when": [
+    "A spec or tickets exist and implementation should start"
+  ],
+  "avoid_when": [
+    "No agreed spec (go to requirements)"
+  ],
+  "requires": [
+    "mattpocock/setup-matt-pocock-skills"
+  ],
+  "command": "/implement",
+  "skill": "implement"
+}

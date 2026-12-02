@@ -1,0 +1,23 @@
+{
+  "collection": "marketingskills",
+  "kind": "skill",
+  "id": "marketingskills/image",
+  "invoke": "model",
+  "stages": [
+    "launch"
+  ],
+  "summary": "Marketing images: OG images, social graphics, product mockups, banners.",
+  "use_when": [
+    "Launch or content needs images"
+  ],
+  "context": {
+    "reads": [
+      ".agents/product-marketing.md"
+    ]
+  },
+  "requires": [
+    "marketingskills/product-marketing"
+  ],
+  "skill": "image",
+  "command": "/image"
+}

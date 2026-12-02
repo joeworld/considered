@@ -1,0 +1,26 @@
+{
+  "collection": "marketingskills",
+  "kind": "skill",
+  "id": "marketingskills/offers",
+  "invoke": "model",
+  "stages": [
+    "position"
+  ],
+  "summary": "Designs the offer itself: value stacking, guarantees, honest urgency, payment plans.",
+  "use_when": [
+    "Services, courses, coaching or high-ticket B2B"
+  ],
+  "avoid_when": [
+    "Self-serve SaaS (use pricing first)"
+  ],
+  "context": {
+    "reads": [
+      ".agents/product-marketing.md"
+    ]
+  },
+  "requires": [
+    "marketingskills/product-marketing"
+  ],
+  "skill": "offers",
+  "command": "/offers"
+}

@@ -1,0 +1,15 @@
+{
+  "collection": "mattpocock",
+  "kind": "skill",
+  "id": "mattpocock/wait-what",
+  "invoke": "user",
+  "stages": [
+    "discover"
+  ],
+  "summary": "Re-pitches the agent's last message in plain language when it did not land.",
+  "use_when": [
+    "The user is confused by an explanation"
+  ],
+  "command": "/wait-what",
+  "skill": "wait-what"
+}

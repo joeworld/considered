@@ -1,0 +1,23 @@
+{
+  "collection": "marketingskills",
+  "kind": "skill",
+  "id": "marketingskills/marketing-council",
+  "invoke": "model",
+  "stages": [
+    "position"
+  ],
+  "summary": "Simulated board of named marketers giving grounded, disagreeing views and a recommendation.",
+  "use_when": [
+    "A positioning or strategy decision where several perspectives help"
+  ],
+  "context": {
+    "reads": [
+      ".agents/product-marketing.md"
+    ]
+  },
+  "requires": [
+    "marketingskills/product-marketing"
+  ],
+  "skill": "marketing-council",
+  "command": "/marketing-council"
+}

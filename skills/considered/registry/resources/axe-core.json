@@ -1,0 +1,39 @@
+{
+  "id": "axe-core",
+  "name": "axe-core",
+  "kind": "tool",
+  "summary": "Automated accessibility rules engine, usable in tests and browsers.",
+  "source": {
+    "url": "https://github.com/dequelabs/axe-core",
+    "license": "MPL-2.0",
+    "maintainer": "axe-core",
+    "trust": "established",
+    "verified": "2026-12-02"
+  },
+  "stages": [
+    "verify"
+  ],
+  "invoke": "n/a",
+  "use_when": [
+    "Adding accessibility checks to end-to-end or component tests"
+  ],
+  "avoid_when": [
+    "As a substitute for keyboard and screen reader testing"
+  ],
+  "install": {
+    "other": {
+      "commands": [
+        "npm install -D @axe-core/playwright"
+      ]
+    }
+  },
+  "detect": {
+    "packages": [
+      "axe-core",
+      "@axe-core/playwright",
+      "@axe-core/react",
+      "jest-axe",
+      "vitest-axe"
+    ]
+  }
+}

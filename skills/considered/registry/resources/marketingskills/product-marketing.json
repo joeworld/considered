@@ -1,0 +1,28 @@
+{
+  "collection": "marketingskills",
+  "kind": "skill",
+  "id": "marketingskills/product-marketing",
+  "invoke": "model",
+  "stages": [
+    "position",
+    "problem"
+  ],
+  "summary": "Creates and maintains .agents/product-marketing.md: product, ICP, positioning, competitors, customer language, brand voice. Every other marketing skill reads it.",
+  "use_when": [
+    "Before any other marketing skill on a project",
+    "Audience or positioning changed",
+    "Seeding positioning from PRODUCT.md"
+  ],
+  "context": {
+    "reads": [
+      "codebase",
+      "README",
+      "PRODUCT.md"
+    ],
+    "writes": [
+      ".agents/product-marketing.md"
+    ]
+  },
+  "skill": "product-marketing",
+  "command": "/product-marketing"
+}

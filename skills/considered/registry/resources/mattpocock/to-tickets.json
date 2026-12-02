@@ -1,0 +1,19 @@
+{
+  "collection": "mattpocock",
+  "kind": "skill",
+  "id": "mattpocock/to-tickets",
+  "invoke": "user",
+  "stages": [
+    "requirements",
+    "build"
+  ],
+  "summary": "Splits a plan or spec into tracer-bullet tickets with blocking edges, locally or on a tracker.",
+  "use_when": [
+    "A spec exists and work needs to be divided for implementation or parallel agents"
+  ],
+  "requires": [
+    "mattpocock/setup-matt-pocock-skills"
+  ],
+  "command": "/to-tickets",
+  "skill": "to-tickets"
+}

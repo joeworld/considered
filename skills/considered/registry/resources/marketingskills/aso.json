@@ -1,0 +1,23 @@
+{
+  "collection": "marketingskills",
+  "kind": "skill",
+  "id": "marketingskills/aso",
+  "invoke": "model",
+  "stages": [
+    "launch"
+  ],
+  "summary": "App Store and Google Play listing optimisation.",
+  "use_when": [
+    "Mobile apps in the stores"
+  ],
+  "context": {
+    "reads": [
+      ".agents/product-marketing.md"
+    ]
+  },
+  "requires": [
+    "marketingskills/product-marketing"
+  ],
+  "skill": "aso",
+  "command": "/aso"
+}

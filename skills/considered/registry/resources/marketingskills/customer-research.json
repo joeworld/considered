@@ -1,0 +1,25 @@
+{
+  "collection": "marketingskills",
+  "kind": "skill",
+  "id": "marketingskills/customer-research",
+  "invoke": "model",
+  "stages": [
+    "problem",
+    "position"
+  ],
+  "summary": "Runs or synthesises customer research: interviews, surveys, reviews, Reddit, JTBD, personas, with limits on what is safe to conclude.",
+  "use_when": [
+    "Validating the problem or audience",
+    "Collecting real customer language for positioning"
+  ],
+  "context": {
+    "reads": [
+      ".agents/product-marketing.md"
+    ]
+  },
+  "requires": [
+    "marketingskills/product-marketing"
+  ],
+  "skill": "customer-research",
+  "command": "/customer-research"
+}

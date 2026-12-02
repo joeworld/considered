@@ -1,0 +1,24 @@
+{
+  "collection": "marketingskills",
+  "kind": "skill",
+  "id": "marketingskills/reverse-engineer-marketing",
+  "invoke": "model",
+  "stages": [
+    "position",
+    "launch"
+  ],
+  "summary": "Dated log of how another company grew, from public data, ending in plays to try.",
+  "use_when": [
+    "The user wants to learn from a specific competitor's growth"
+  ],
+  "context": {
+    "reads": [
+      ".agents/product-marketing.md"
+    ]
+  },
+  "requires": [
+    "marketingskills/product-marketing"
+  ],
+  "skill": "reverse-engineer-marketing",
+  "command": "/reverse-engineer-marketing"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lighthouse",
+  "name": "Lighthouse",
+  "kind": "tool",
+  "summary": "Audits pages for performance, accessibility, best practices and SEO.",
+  "source": {
+    "url": "https://developer.chrome.com/docs/lighthouse",
+    "license": "Apache-2.0",
+    "maintainer": "Lighthouse",
+    "trust": "established",
+    "verified": "2026-12-02"
+  },
+  "stages": [
+    "verify",
+    "launch"
+  ],
+  "invoke": "n/a",
+  "use_when": [
+    "Before a release or launch, on key pages",
+    "Recording performance numbers for budgets"
+  ],
+  "avoid_when": [
+    "Logged-in app screens that need complex setup (use Playwright with metrics instead)"
+  ],
+  "install": {
+    "other": {
+      "commands": [
+        "npx lighthouse <url> --view"
+      ]
+    }
+  },
+  "detect": {
+    "packages": [
+      "lighthouse",
+      "@lhci/cli"
+    ]
+  }
+}

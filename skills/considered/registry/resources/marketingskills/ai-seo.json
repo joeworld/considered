@@ -1,0 +1,23 @@
+{
+  "collection": "marketingskills",
+  "kind": "skill",
+  "id": "marketingskills/ai-seo",
+  "invoke": "model",
+  "stages": [
+    "launch"
+  ],
+  "summary": "Getting cited in AI answers (ChatGPT, Perplexity, AI Overviews): AEO, GEO, llms.txt.",
+  "use_when": [
+    "The audience researches with AI assistants"
+  ],
+  "context": {
+    "reads": [
+      ".agents/product-marketing.md"
+    ]
+  },
+  "requires": [
+    "marketingskills/product-marketing"
+  ],
+  "skill": "ai-seo",
+  "command": "/ai-seo"
+}

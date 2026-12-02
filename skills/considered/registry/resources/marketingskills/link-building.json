@@ -1,0 +1,23 @@
+{
+  "collection": "marketingskills",
+  "kind": "skill",
+  "id": "marketingskills/link-building",
+  "invoke": "model",
+  "stages": [
+    "launch"
+  ],
+  "summary": "Backlinks and mentions for rankings and AI citations, with safe tactics.",
+  "use_when": [
+    "SEO is a core channel and the site has content worth linking"
+  ],
+  "context": {
+    "reads": [
+      ".agents/product-marketing.md"
+    ]
+  },
+  "requires": [
+    "marketingskills/product-marketing"
+  ],
+  "skill": "link-building",
+  "command": "/link-building"
+}

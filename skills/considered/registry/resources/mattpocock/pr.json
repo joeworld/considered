@@ -1,0 +1,15 @@
+{
+  "collection": "mattpocock",
+  "kind": "skill",
+  "id": "mattpocock/pr",
+  "invoke": "model",
+  "stages": [
+    "build"
+  ],
+  "summary": "Shapes a pull request body: the smallest visual summary, before/after evidence, and a merge-danger call.",
+  "use_when": [
+    "Writing a pull request description"
+  ],
+  "command": "/pr",
+  "skill": "pr"
+}

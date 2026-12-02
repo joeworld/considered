@@ -1,0 +1,23 @@
+{
+  "collection": "marketingskills",
+  "kind": "skill",
+  "id": "marketingskills/marketing-loops",
+  "invoke": "model",
+  "stages": [
+    "launch"
+  ],
+  "summary": "Recurring marketing jobs an agent runs on a schedule: SEO checks, churn watches, outbound triage.",
+  "use_when": [
+    "After launch, to automate routine marketing checks"
+  ],
+  "context": {
+    "reads": [
+      ".agents/product-marketing.md"
+    ]
+  },
+  "requires": [
+    "marketingskills/product-marketing"
+  ],
+  "skill": "marketing-loops",
+  "command": "/marketing-loops"
+}

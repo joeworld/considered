@@ -1,0 +1,27 @@
+{
+  "collection": "marketingskills",
+  "kind": "skill",
+  "id": "marketingskills/marketing-plan",
+  "invoke": "model",
+  "stages": [
+    "position",
+    "launch"
+  ],
+  "summary": "Full marketing or go-to-market plan across AARRR with channels, budget, team and sequencing.",
+  "use_when": [
+    "Positioning is settled and the user needs a plan to execute"
+  ],
+  "avoid_when": [
+    "Positioning undefined (use product-marketing first)"
+  ],
+  "context": {
+    "reads": [
+      ".agents/product-marketing.md"
+    ]
+  },
+  "requires": [
+    "marketingskills/product-marketing"
+  ],
+  "skill": "marketing-plan",
+  "command": "/marketing-plan"
+}

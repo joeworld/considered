@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "considered",
+  "owner": { "name": "Joseph O. Ojo", "url": "https://github.com/joeworld" },
+  "metadata": {
+    "description": "Considered: product development orchestration for coding agents.",
+    "version": "0.1.0",
+    "repository": "https://github.com/joeworld/considered"
+  },
+  "plugins": [
+    {
+      "name": "considered",
+      "source": "./",
+      "description": "Finds what a project is missing, coordinates specialist skills with consent, and keeps a version-controlled knowledge base any agent can resume from.",
+      "license": "MIT",
+      "keywords": ["orchestration", "product", "design", "quality"]
+    }
+  ]
+}

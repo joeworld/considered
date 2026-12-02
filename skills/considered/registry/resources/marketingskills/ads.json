@@ -1,0 +1,26 @@
+{
+  "collection": "marketingskills",
+  "kind": "skill",
+  "id": "marketingskills/ads",
+  "invoke": "model",
+  "stages": [
+    "launch"
+  ],
+  "summary": "Planning, running and fixing paid ads on Google, Meta and LinkedIn.",
+  "use_when": [
+    "Paid acquisition with a known budget"
+  ],
+  "avoid_when": [
+    "Before positioning and tracking are in place"
+  ],
+  "context": {
+    "reads": [
+      ".agents/product-marketing.md"
+    ]
+  },
+  "requires": [
+    "marketingskills/product-marketing"
+  ],
+  "skill": "ads",
+  "command": "/ads"
+}

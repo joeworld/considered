@@ -1,0 +1,16 @@
+{
+  "collection": "mattpocock",
+  "kind": "skill",
+  "id": "mattpocock/setup-matt-pocock-skills",
+  "invoke": "user",
+  "stages": [
+    "discover",
+    "requirements"
+  ],
+  "summary": "Configures the repo for the engineering skills: issue tracker, triage labels, where domain docs live.",
+  "use_when": [
+    "Once per repo, before the first use of grill-with-docs, to-spec, to-tickets, implement, wayfinder or triage"
+  ],
+  "command": "/setup-matt-pocock-skills",
+  "skill": "setup-matt-pocock-skills"
+}

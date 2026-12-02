@@ -1,0 +1,138 @@
+{
+  "id": "mattpocock",
+  "name": "Matt Pocock's skills",
+  "kind": "skill-collection",
+  "summary": "Engineering skills for real software work: grilling, specs and tickets, TDD, diagnosis, deep-module design, code review.",
+  "source": {
+    "url": "https://github.com/mattpocock/skills",
+    "repo": "mattpocock/skills",
+    "license": "MIT",
+    "maintainer": "Matt Pocock",
+    "trust": "established",
+    "verified": "2026-12-02"
+  },
+  "stages": [
+    "architecture",
+    "build",
+    "design-research",
+    "design-system",
+    "discover",
+    "launch",
+    "problem",
+    "requirements",
+    "verify"
+  ],
+  "use_when": [
+    "Engineering work in a repository where alignment, test feedback and code design matter"
+  ],
+  "avoid_when": [
+    "Pure marketing or design work with no code"
+  ],
+  "install": {
+    "claude-code": {
+      "recommended": true,
+      "commands": [
+        "claude plugin install mattpocock-skills@claude-plugins-official"
+      ],
+      "notes": "Installs the whole collection and updates itself."
+    },
+    "codex": {
+      "recommended": true,
+      "commands": [
+        "codex plugin marketplace add mattpocock/skills",
+        "codex plugin add mattpocock-skills@mattpocock"
+      ]
+    },
+    "other": {
+      "commands": [
+        "npx skills@latest add mattpocock/skills -a <agent>"
+      ],
+      "notes": "Copies editable files; choose the skills you need and include setup-matt-pocock-skills. Update with npx skills@latest update."
+    },
+    "notes": "Pick one route per agent. Installing the plugin and an npx copy gives every skill twice."
+  },
+  "detect": {
+    "skills": [
+      "grill-with-docs",
+      "grill-me",
+      "grilling",
+      "domain-modeling",
+      "wayfinder",
+      "to-spec",
+      "to-tickets",
+      "implement",
+      "implement-spec",
+      "tdd",
+      "diagnosing-bugs",
+      "codebase-design",
+      "improve-codebase-architecture",
+      "prototype",
+      "research",
+      "code-review",
+      "pr",
+      "retro",
+      "triage",
+      "setup-matt-pocock-skills",
+      "handoff",
+      "to-questionnaire",
+      "writing-for-agents",
+      "wizard",
+      "wait-what",
+      "teach",
+      "ask-matt"
+    ],
+    "plugins": [
+      "mattpocock-skills"
+    ]
+  },
+  "requires": [
+    "Run /setup-matt-pocock-skills once per repo before the engineering flow skills"
+  ],
+  "conflicts": [
+    "Older versions of these skills used CONTEXT.md; current ones use GLOSSARY.md. Keep one."
+  ],
+  "context": {
+    "reads": [
+      "GLOSSARY.md",
+      "docs/adr/",
+      "AGENTS.md"
+    ],
+    "writes": [
+      "GLOSSARY.md",
+      "docs/adr/",
+      "issue tracker"
+    ]
+  },
+  "notes": [
+    "Most orchestrating skills set disable-model-invocation, so the user must type them. Members marked invoke=user cannot be started by the agent."
+  ],
+  "members": [
+    "mattpocock/grill-with-docs",
+    "mattpocock/grill-me",
+    "mattpocock/grilling",
+    "mattpocock/domain-modeling",
+    "mattpocock/wayfinder",
+    "mattpocock/to-spec",
+    "mattpocock/to-tickets",
+    "mattpocock/implement",
+    "mattpocock/implement-spec",
+    "mattpocock/tdd",
+    "mattpocock/diagnosing-bugs",
+    "mattpocock/codebase-design",
+    "mattpocock/improve-codebase-architecture",
+    "mattpocock/prototype",
+    "mattpocock/research",
+    "mattpocock/code-review",
+    "mattpocock/pr",
+    "mattpocock/retro",
+    "mattpocock/triage",
+    "mattpocock/setup-matt-pocock-skills",
+    "mattpocock/handoff",
+    "mattpocock/to-questionnaire",
+    "mattpocock/writing-for-agents",
+    "mattpocock/wizard",
+    "mattpocock/wait-what",
+    "mattpocock/teach",
+    "mattpocock/ask-matt"
+  ]
+}

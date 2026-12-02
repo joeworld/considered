@@ -1,0 +1,23 @@
+{
+  "collection": "marketingskills",
+  "kind": "skill",
+  "id": "marketingskills/marketing-ideas",
+  "invoke": "model",
+  "stages": [
+    "launch"
+  ],
+  "summary": "Library of 139 growth ideas for software products with little time or budget.",
+  "use_when": [
+    "After launch, looking for the next channels to try"
+  ],
+  "context": {
+    "reads": [
+      ".agents/product-marketing.md"
+    ]
+  },
+  "requires": [
+    "marketingskills/product-marketing"
+  ],
+  "skill": "marketing-ideas",
+  "command": "/marketing-ideas"
+}

@@ -1,0 +1,24 @@
+{
+  "collection": "marketingskills",
+  "kind": "skill",
+  "id": "marketingskills/copywriting",
+  "invoke": "model",
+  "stages": [
+    "position",
+    "launch"
+  ],
+  "summary": "Writes or rewrites page copy with supportable claims, diagnosing whether to start fresh or edit.",
+  "use_when": [
+    "Homepage, landing, pricing or feature page copy"
+  ],
+  "context": {
+    "reads": [
+      ".agents/product-marketing.md"
+    ]
+  },
+  "requires": [
+    "marketingskills/product-marketing"
+  ],
+  "skill": "copywriting",
+  "command": "/copywriting"
+}

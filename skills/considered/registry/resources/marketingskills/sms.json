@@ -1,0 +1,23 @@
+{
+  "collection": "marketingskills",
+  "kind": "skill",
+  "id": "marketingskills/sms",
+  "invoke": "model",
+  "stages": [
+    "launch"
+  ],
+  "summary": "SMS, MMS and WhatsApp marketing with compliance rules.",
+  "use_when": [
+    "Consumer products where texting fits the audience"
+  ],
+  "context": {
+    "reads": [
+      ".agents/product-marketing.md"
+    ]
+  },
+  "requires": [
+    "marketingskills/product-marketing"
+  ],
+  "skill": "sms",
+  "command": "/sms"
+}

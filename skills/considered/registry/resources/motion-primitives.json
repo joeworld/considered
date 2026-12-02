@@ -1,0 +1,43 @@
+{
+  "id": "motion-primitives",
+  "name": "Motion Primitives",
+  "kind": "library",
+  "summary": "Copy-in animated components built with Motion and Tailwind CSS.",
+  "source": {
+    "url": "https://motion-primitives.com/",
+    "license": "MIT",
+    "maintainer": "Motion Primitives",
+    "trust": "established",
+    "verified": "2026-12-02"
+  },
+  "stages": [
+    "design-system",
+    "build"
+  ],
+  "invoke": "n/a",
+  "use_when": [
+    "React + Tailwind projects wanting polished animated components (text effects, transitions, carousels) without building them"
+  ],
+  "avoid_when": [
+    "Projects without Tailwind",
+    "When the design system needs its own motion language"
+  ],
+  "install": {
+    "other": {
+      "commands": [
+        "npx motion-primitives@latest add <component>"
+      ]
+    }
+  },
+  "detect": {
+    "packages": []
+  },
+  "requires": [
+    "React",
+    "Tailwind CSS",
+    "motion"
+  ],
+  "alternatives": [
+    "animate-ui"
+  ]
+}

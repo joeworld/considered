@@ -1,0 +1,23 @@
+{
+  "collection": "marketingskills",
+  "kind": "skill",
+  "id": "marketingskills/churn-prevention",
+  "invoke": "model",
+  "stages": [
+    "launch"
+  ],
+  "summary": "Cancellation flows, exit surveys, save offers, dunning and failed-payment recovery.",
+  "use_when": [
+    "Customers cancel and the user wants to know why or reduce it"
+  ],
+  "context": {
+    "reads": [
+      ".agents/product-marketing.md"
+    ]
+  },
+  "requires": [
+    "marketingskills/product-marketing"
+  ],
+  "skill": "churn-prevention",
+  "command": "/churn-prevention"
+}

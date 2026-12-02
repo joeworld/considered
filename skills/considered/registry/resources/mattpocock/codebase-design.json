@@ -1,0 +1,17 @@
+{
+  "collection": "mattpocock",
+  "kind": "skill",
+  "id": "mattpocock/codebase-design",
+  "invoke": "model",
+  "stages": [
+    "architecture",
+    "build"
+  ],
+  "summary": "Vocabulary and discipline for deep modules: lots of behaviour behind small interfaces at clean seams.",
+  "use_when": [
+    "Designing module boundaries or an interface",
+    "Making code more testable or easier for agents to navigate"
+  ],
+  "command": "/codebase-design",
+  "skill": "codebase-design"
+}

@@ -1,0 +1,4 @@
+node_modules/
+*-workspace/
+evals/runs/
+.DS_Store

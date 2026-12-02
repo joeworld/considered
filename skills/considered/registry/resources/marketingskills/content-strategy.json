@@ -1,0 +1,23 @@
+{
+  "collection": "marketingskills",
+  "kind": "skill",
+  "id": "marketingskills/content-strategy",
+  "invoke": "model",
+  "stages": [
+    "launch"
+  ],
+  "summary": "Content planning: topic clusters, calendars, roadmaps tied to customers and search.",
+  "use_when": [
+    "Planning a blog or content programme"
+  ],
+  "context": {
+    "reads": [
+      ".agents/product-marketing.md"
+    ]
+  },
+  "requires": [
+    "marketingskills/product-marketing"
+  ],
+  "skill": "content-strategy",
+  "command": "/content-strategy"
+}

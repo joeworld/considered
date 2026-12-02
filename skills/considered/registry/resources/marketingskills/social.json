@@ -1,0 +1,24 @@
+{
+  "collection": "marketingskills",
+  "kind": "skill",
+  "id": "marketingskills/social",
+  "invoke": "model",
+  "stages": [
+    "launch"
+  ],
+  "summary": "Organic social content and calendars, including build-in-public posts from commits.",
+  "use_when": [
+    "Announcing on LinkedIn, X or other networks",
+    "Building in public"
+  ],
+  "context": {
+    "reads": [
+      ".agents/product-marketing.md"
+    ]
+  },
+  "requires": [
+    "marketingskills/product-marketing"
+  ],
+  "skill": "social",
+  "command": "/social"
+}

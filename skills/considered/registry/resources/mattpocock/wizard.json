@@ -1,0 +1,20 @@
+{
+  "collection": "mattpocock",
+  "kind": "skill",
+  "id": "mattpocock/wizard",
+  "invoke": "model",
+  "stages": [
+    "build",
+    "launch"
+  ],
+  "summary": "Generates an interactive bash wizard for steps only a human can do: credentials, dashboards, provisioning, cutovers.",
+  "use_when": [
+    "Setup requires the user's accounts or secrets",
+    "A one-off migration or cutover"
+  ],
+  "avoid_when": [
+    "Steps the agent can do itself"
+  ],
+  "command": "/wizard",
+  "skill": "wizard"
+}

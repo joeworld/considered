@@ -1,0 +1,18 @@
+{
+  "collection": "mattpocock",
+  "kind": "skill",
+  "id": "mattpocock/prototype",
+  "invoke": "model",
+  "stages": [
+    "architecture",
+    "design-system",
+    "design-research"
+  ],
+  "summary": "Throwaway prototype to answer a design question: a single HTML file for logic, or several radically different UI variations.",
+  "use_when": [
+    "Unsure whether a state model or interaction feels right",
+    "Comparing very different layouts before committing"
+  ],
+  "command": "/prototype",
+  "skill": "prototype"
+}

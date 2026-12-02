@@ -1,0 +1,23 @@
+{
+  "collection": "marketingskills",
+  "kind": "skill",
+  "id": "marketingskills/ad-creative",
+  "invoke": "model",
+  "stages": [
+    "launch"
+  ],
+  "summary": "Ad headlines, primary text and variations; fresh angles when creative fatigues.",
+  "use_when": [
+    "Paid campaigns need creative"
+  ],
+  "context": {
+    "reads": [
+      ".agents/product-marketing.md"
+    ]
+  },
+  "requires": [
+    "marketingskills/product-marketing"
+  ],
+  "skill": "ad-creative",
+  "command": "/ad-creative"
+}

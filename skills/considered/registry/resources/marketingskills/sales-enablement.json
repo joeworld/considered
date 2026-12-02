@@ -1,0 +1,23 @@
+{
+  "collection": "marketingskills",
+  "kind": "skill",
+  "id": "marketingskills/sales-enablement",
+  "invoke": "model",
+  "stages": [
+    "launch"
+  ],
+  "summary": "Sales collateral: decks, one-pagers, objection handling, demo scripts, battle cards.",
+  "use_when": [
+    "Sales-led products with reps or champions"
+  ],
+  "context": {
+    "reads": [
+      ".agents/product-marketing.md"
+    ]
+  },
+  "requires": [
+    "marketingskills/product-marketing"
+  ],
+  "skill": "sales-enablement",
+  "command": "/sales-enablement"
+}

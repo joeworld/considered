@@ -1,0 +1,23 @@
+{
+  "collection": "marketingskills",
+  "kind": "skill",
+  "id": "marketingskills/free-tools",
+  "invoke": "model",
+  "stages": [
+    "launch"
+  ],
+  "summary": "Free tools as marketing: calculators, graders, generators.",
+  "use_when": [
+    "A small useful tool could attract the audience"
+  ],
+  "context": {
+    "reads": [
+      ".agents/product-marketing.md"
+    ]
+  },
+  "requires": [
+    "marketingskills/product-marketing"
+  ],
+  "skill": "free-tools",
+  "command": "/free-tools"
+}

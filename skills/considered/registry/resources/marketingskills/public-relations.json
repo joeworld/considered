@@ -1,0 +1,23 @@
+{
+  "collection": "marketingskills",
+  "kind": "skill",
+  "id": "marketingskills/public-relations",
+  "invoke": "model",
+  "stages": [
+    "launch"
+  ],
+  "summary": "Press and media: pitches, releases, media lists, podcast prep, crisis handling.",
+  "use_when": [
+    "The launch has a story worth press coverage"
+  ],
+  "context": {
+    "reads": [
+      ".agents/product-marketing.md"
+    ]
+  },
+  "requires": [
+    "marketingskills/product-marketing"
+  ],
+  "skill": "public-relations",
+  "command": "/public-relations"
+}

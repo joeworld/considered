@@ -1,0 +1,24 @@
+{
+  "collection": "marketingskills",
+  "kind": "skill",
+  "id": "marketingskills/signup",
+  "invoke": "model",
+  "stages": [
+    "design-system",
+    "launch"
+  ],
+  "summary": "Signup, registration and trial-start flows: fields, steps, SSO, card requirements.",
+  "use_when": [
+    "Designing or fixing the signup flow"
+  ],
+  "context": {
+    "reads": [
+      ".agents/product-marketing.md"
+    ]
+  },
+  "requires": [
+    "marketingskills/product-marketing"
+  ],
+  "skill": "signup",
+  "command": "/signup"
+}

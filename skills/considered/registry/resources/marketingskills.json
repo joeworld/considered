@@ -1,0 +1,178 @@
+{
+  "id": "marketingskills",
+  "name": "Marketing Skills by Corey Haines",
+  "kind": "skill-collection",
+  "summary": "Marketing skills for positioning, research, pricing, copy, CRO, SEO, analytics, launches and growth. All share one product marketing context file.",
+  "source": {
+    "url": "https://github.com/coreyhaines31/marketingskills",
+    "repo": "coreyhaines31/marketingskills",
+    "license": "MIT",
+    "maintainer": "Corey Haines",
+    "trust": "established",
+    "verified": "2026-12-02"
+  },
+  "stages": [
+    "design-system",
+    "launch",
+    "position",
+    "problem",
+    "verify"
+  ],
+  "use_when": [
+    "Any positioning, pricing, messaging, launch or growth work"
+  ],
+  "avoid_when": [
+    "Spikes and internal tools with no audience to persuade"
+  ],
+  "install": {
+    "claude-code": {
+      "recommended": true,
+      "commands": [
+        "npx skills add coreyhaines31/marketingskills --skill product-marketing <skill> -a claude-code"
+      ],
+      "notes": "Installs only the named skills. Always include product-marketing."
+    },
+    "codex": {
+      "recommended": true,
+      "commands": [
+        "npx skills add coreyhaines31/marketingskills --skill product-marketing <skill> -a codex"
+      ]
+    },
+    "other": {
+      "commands": [
+        "claude plugin marketplace add coreyhaines31/marketingskills",
+        "claude plugin install marketing-skills@marketingskills",
+        "codex plugin marketplace add coreyhaines31/marketingskills"
+      ],
+      "notes": "Plugin routes install all 53 skills."
+    },
+    "notes": "From inside an agent session, always pass -a; otherwise npx skills may install only to .agents/skills/, which Claude Code does not read."
+  },
+  "detect": {
+    "skills": [
+      "product-marketing",
+      "customer-research",
+      "competitor-profiling",
+      "competitors",
+      "pricing",
+      "offers",
+      "marketing-psychology",
+      "marketing-council",
+      "marketing-plan",
+      "marketing-ideas",
+      "site-architecture",
+      "copywriting",
+      "copy-editing",
+      "cro",
+      "signup",
+      "onboarding",
+      "paywalls",
+      "popups",
+      "churn-prevention",
+      "analytics",
+      "conversion-tracking",
+      "ab-testing",
+      "attribution",
+      "seo-audit",
+      "ai-seo",
+      "schema",
+      "programmatic-seo",
+      "content-strategy",
+      "link-building",
+      "launch",
+      "directory-submissions",
+      "public-relations",
+      "social",
+      "emails",
+      "cold-email",
+      "prospecting",
+      "sales-enablement",
+      "revops",
+      "lead-magnets",
+      "free-tools",
+      "referrals",
+      "co-marketing",
+      "community-marketing",
+      "influencer-marketing",
+      "events",
+      "ads",
+      "ad-creative",
+      "aso",
+      "sms",
+      "video",
+      "image",
+      "reverse-engineer-marketing",
+      "marketing-loops"
+    ],
+    "plugins": [
+      "marketing-skills"
+    ]
+  },
+  "context": {
+    "reads": [
+      ".agents/product-marketing.md"
+    ],
+    "writes": [
+      ".agents/product-marketing.md"
+    ]
+  },
+  "notes": [
+    "Every skill reads .agents/product-marketing.md first. Create it with product-marketing before using the others.",
+    "Several skills already strip AI writing tells; humanizer is still worth running on final copy."
+  ],
+  "members": [
+    "marketingskills/product-marketing",
+    "marketingskills/customer-research",
+    "marketingskills/competitor-profiling",
+    "marketingskills/competitors",
+    "marketingskills/pricing",
+    "marketingskills/offers",
+    "marketingskills/marketing-psychology",
+    "marketingskills/marketing-council",
+    "marketingskills/marketing-plan",
+    "marketingskills/marketing-ideas",
+    "marketingskills/site-architecture",
+    "marketingskills/copywriting",
+    "marketingskills/copy-editing",
+    "marketingskills/cro",
+    "marketingskills/signup",
+    "marketingskills/onboarding",
+    "marketingskills/paywalls",
+    "marketingskills/popups",
+    "marketingskills/churn-prevention",
+    "marketingskills/analytics",
+    "marketingskills/conversion-tracking",
+    "marketingskills/ab-testing",
+    "marketingskills/attribution",
+    "marketingskills/seo-audit",
+    "marketingskills/ai-seo",
+    "marketingskills/schema",
+    "marketingskills/programmatic-seo",
+    "marketingskills/content-strategy",
+    "marketingskills/link-building",
+    "marketingskills/launch",
+    "marketingskills/directory-submissions",
+    "marketingskills/public-relations",
+    "marketingskills/social",
+    "marketingskills/emails",
+    "marketingskills/cold-email",
+    "marketingskills/prospecting",
+    "marketingskills/sales-enablement",
+    "marketingskills/revops",
+    "marketingskills/lead-magnets",
+    "marketingskills/free-tools",
+    "marketingskills/referrals",
+    "marketingskills/co-marketing",
+    "marketingskills/community-marketing",
+    "marketingskills/influencer-marketing",
+    "marketingskills/events",
+    "marketingskills/ads",
+    "marketingskills/ad-creative",
+    "marketingskills/aso",
+    "marketingskills/sms",
+    "marketingskills/video",
+    "marketingskills/image",
+    "marketingskills/reverse-engineer-marketing",
+    "marketingskills/marketing-loops"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "playwright",
+  "name": "Playwright",
+  "kind": "tool",
+  "summary": "End-to-end browser testing across Chromium, Firefox and WebKit.",
+  "source": {
+    "url": "https://playwright.dev/",
+    "license": "Apache-2.0",
+    "maintainer": "Playwright",
+    "trust": "established",
+    "verified": "2026-12-02"
+  },
+  "stages": [
+    "verify",
+    "build"
+  ],
+  "invoke": "n/a",
+  "use_when": [
+    "Critical user flows need automated end-to-end checks",
+    "Product profile and above with a web UI"
+  ],
+  "avoid_when": [
+    "Spikes"
+  ],
+  "install": {
+    "other": {
+      "commands": [
+        "npm init playwright@latest"
+      ]
+    }
+  },
+  "detect": {
+    "packages": [
+      "@playwright/test",
+      "playwright"
+    ]
+  }
+}

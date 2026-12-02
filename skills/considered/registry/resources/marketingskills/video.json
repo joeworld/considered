@@ -1,0 +1,26 @@
+{
+  "collection": "marketingskills",
+  "kind": "skill",
+  "id": "marketingskills/video",
+  "invoke": "model",
+  "stages": [
+    "launch"
+  ],
+  "summary": "Chooses a video approach (screen recording, AI avatar, generated, Remotion) and makes videos repeatably.",
+  "use_when": [
+    "The user needs product or marketing video and has not chosen an approach"
+  ],
+  "avoid_when": [
+    "A polished cinematic promo from the real UI (use video-shotcraft)"
+  ],
+  "context": {
+    "reads": [
+      ".agents/product-marketing.md"
+    ]
+  },
+  "requires": [
+    "marketingskills/product-marketing"
+  ],
+  "skill": "video",
+  "command": "/video"
+}

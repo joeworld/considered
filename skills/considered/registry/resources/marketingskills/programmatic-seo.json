@@ -1,0 +1,23 @@
+{
+  "collection": "marketingskills",
+  "kind": "skill",
+  "id": "marketingskills/programmatic-seo",
+  "invoke": "model",
+  "stages": [
+    "launch"
+  ],
+  "summary": "Template-and-data SEO page sets that are useful rather than thin.",
+  "use_when": [
+    "Many similar pages (integrations, locations, comparisons) are planned"
+  ],
+  "context": {
+    "reads": [
+      ".agents/product-marketing.md"
+    ]
+  },
+  "requires": [
+    "marketingskills/product-marketing"
+  ],
+  "skill": "programmatic-seo",
+  "command": "/programmatic-seo"
+}

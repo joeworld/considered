@@ -1,0 +1,25 @@
+{
+  "collection": "marketingskills",
+  "kind": "skill",
+  "id": "marketingskills/marketing-psychology",
+  "invoke": "model",
+  "stages": [
+    "position",
+    "design-system"
+  ],
+  "summary": "Applies behavioural science honestly: anchoring, social proof, loss aversion, framing.",
+  "use_when": [
+    "Checking whether a persuasion tactic is honest",
+    "Understanding buyer behaviour"
+  ],
+  "context": {
+    "reads": [
+      ".agents/product-marketing.md"
+    ]
+  },
+  "requires": [
+    "marketingskills/product-marketing"
+  ],
+  "skill": "marketing-psychology",
+  "command": "/marketing-psychology"
+}

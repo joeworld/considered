@@ -1,0 +1,25 @@
+{
+  "collection": "marketingskills",
+  "kind": "skill",
+  "id": "marketingskills/cro",
+  "invoke": "model",
+  "stages": [
+    "launch",
+    "verify"
+  ],
+  "summary": "Conversion optimisation for pages and forms: what to change first and why.",
+  "use_when": [
+    "A page or form is live and underperforming",
+    "Reviewing a landing page before launch"
+  ],
+  "context": {
+    "reads": [
+      ".agents/product-marketing.md"
+    ]
+  },
+  "requires": [
+    "marketingskills/product-marketing"
+  ],
+  "skill": "cro",
+  "command": "/cro"
+}

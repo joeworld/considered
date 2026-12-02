@@ -1,0 +1,23 @@
+{
+  "collection": "marketingskills",
+  "kind": "skill",
+  "id": "marketingskills/referrals",
+  "invoke": "model",
+  "stages": [
+    "launch"
+  ],
+  "summary": "Referral, affiliate and partner programmes and word of mouth.",
+  "use_when": [
+    "Satisfied users exist and could bring others"
+  ],
+  "context": {
+    "reads": [
+      ".agents/product-marketing.md"
+    ]
+  },
+  "requires": [
+    "marketingskills/product-marketing"
+  ],
+  "skill": "referrals",
+  "command": "/referrals"
+}

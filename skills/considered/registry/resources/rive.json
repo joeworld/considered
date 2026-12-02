@@ -1,0 +1,43 @@
+{
+  "id": "rive",
+  "name": "Rive",
+  "kind": "library",
+  "summary": "Interactive vector animations with state machines, authored in the Rive editor and played by small runtimes.",
+  "source": {
+    "url": "https://rive.app/",
+    "license": "MIT (runtimes); editor is a hosted product",
+    "maintainer": "Rive",
+    "trust": "established",
+    "verified": "2026-12-02"
+  },
+  "stages": [
+    "design-system",
+    "build"
+  ],
+  "invoke": "n/a",
+  "use_when": [
+    "Interactive illustrations, animated mascots, onboarding scenes that respond to input",
+    "A designer will author the animations"
+  ],
+  "avoid_when": [
+    "Ordinary UI transitions",
+    "No one on the team will use the Rive editor"
+  ],
+  "install": {
+    "other": {
+      "commands": [
+        "npm install @rive-app/react-canvas"
+      ]
+    }
+  },
+  "detect": {
+    "packages": [
+      "@rive-app/react-canvas",
+      "@rive-app/canvas",
+      "@rive-app/react-webgl2"
+    ]
+  },
+  "alternatives": [
+    "lottie"
+  ]
+}

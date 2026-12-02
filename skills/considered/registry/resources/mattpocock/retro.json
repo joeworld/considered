@@ -1,0 +1,17 @@
+{
+  "collection": "mattpocock",
+  "kind": "skill",
+  "id": "mattpocock/retro",
+  "invoke": "user",
+  "stages": [
+    "launch",
+    "build"
+  ],
+  "summary": "Retrospective on a coding session, suggesting improvements to the agent environment, most severe first.",
+  "use_when": [
+    "After a long or frustrating session",
+    "Agents keep making the same mistakes in this repo"
+  ],
+  "command": "/retro",
+  "skill": "retro"
+}

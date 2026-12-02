@@ -1,0 +1,23 @@
+{
+  "collection": "marketingskills",
+  "kind": "skill",
+  "id": "marketingskills/attribution",
+  "invoke": "model",
+  "stages": [
+    "launch"
+  ],
+  "summary": "Works out which marketing drives revenue: models, incrementality, self-reported attribution.",
+  "use_when": [
+    "Several channels running and budget decisions depend on which work"
+  ],
+  "context": {
+    "reads": [
+      ".agents/product-marketing.md"
+    ]
+  },
+  "requires": [
+    "marketingskills/product-marketing"
+  ],
+  "skill": "attribution",
+  "command": "/attribution"
+}

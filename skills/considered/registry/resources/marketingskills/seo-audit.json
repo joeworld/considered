@@ -1,0 +1,25 @@
+{
+  "collection": "marketingskills",
+  "kind": "skill",
+  "id": "marketingskills/seo-audit",
+  "invoke": "model",
+  "stages": [
+    "launch",
+    "verify"
+  ],
+  "summary": "Technical and on-page SEO audits: indexing, canonicals, Core Web Vitals, local SEO.",
+  "use_when": [
+    "Before launching a marketing site",
+    "Traffic dropped or pages do not rank"
+  ],
+  "context": {
+    "reads": [
+      ".agents/product-marketing.md"
+    ]
+  },
+  "requires": [
+    "marketingskills/product-marketing"
+  ],
+  "skill": "seo-audit",
+  "command": "/seo-audit"
+}

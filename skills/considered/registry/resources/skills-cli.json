@@ -1,0 +1,44 @@
+{
+  "id": "skills-cli",
+  "name": "skills CLI (npx skills)",
+  "kind": "tool",
+  "summary": "The open Agent Skills installer: adds, lists, updates and removes skills for 75+ agents and records project installs in skills-lock.json.",
+  "source": {
+    "url": "https://github.com/vercel-labs/skills",
+    "repo": "vercel-labs/skills",
+    "license": "MIT",
+    "maintainer": "Vercel",
+    "trust": "vendor",
+    "verified": "2026-12-02"
+  },
+  "stages": [
+    "discover"
+  ],
+  "invoke": "n/a",
+  "use_when": [
+    "Installing a skill for an agent without its own plugin route",
+    "Restoring project skills from skills-lock.json (npx skills install)"
+  ],
+  "avoid_when": [
+    "The skill's maintained plugin route is available for the user's agent"
+  ],
+  "install": {
+    "other": {
+      "commands": [
+        "npx skills add <owner/repo> [--skill <name>] -a <agent> [-g]"
+      ]
+    }
+  },
+  "requires": [
+    "Node.js 22.20 or later"
+  ],
+  "detect": {
+    "files": [
+      "skills-lock.json"
+    ]
+  },
+  "notes": [
+    "Set DISABLE_TELEMETRY=1 to turn off its anonymous usage telemetry.",
+    "Project installs go to .claude/skills/ for Claude Code and .agents/skills/ for most other agents; -g installs per user."
+  ]
+}

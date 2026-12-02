@@ -1,0 +1,28 @@
+{
+  "collection": "mattpocock",
+  "kind": "skill",
+  "id": "mattpocock/domain-modeling",
+  "invoke": "model",
+  "stages": [
+    "requirements",
+    "architecture"
+  ],
+  "summary": "Builds and sharpens the domain model: challenges terms, stress-tests with edge cases, updates GLOSSARY.md and ADRs.",
+  "use_when": [
+    "Terminology is inconsistent between people, docs and code",
+    "Designing the data model",
+    "Recording or editing an ADR"
+  ],
+  "context": {
+    "reads": [
+      "GLOSSARY.md",
+      "docs/adr/"
+    ],
+    "writes": [
+      "GLOSSARY.md",
+      "docs/adr/"
+    ]
+  },
+  "command": "/domain-modeling",
+  "skill": "domain-modeling"
+}

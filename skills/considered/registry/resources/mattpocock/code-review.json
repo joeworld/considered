@@ -1,0 +1,17 @@
+{
+  "collection": "mattpocock",
+  "kind": "skill",
+  "id": "mattpocock/code-review",
+  "invoke": "model",
+  "stages": [
+    "verify",
+    "build"
+  ],
+  "summary": "Two-axis review of a diff since a fixed point: repo standards and faithfulness to the spec, in parallel subagents.",
+  "use_when": [
+    "Before merging significant work",
+    "The engineering gate at product or critical profile"
+  ],
+  "command": "/code-review",
+  "skill": "code-review"
+}

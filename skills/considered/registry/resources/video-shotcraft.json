@@ -1,0 +1,64 @@
+{
+  "id": "video-shotcraft",
+  "name": "Video Shotcraft",
+  "kind": "skill",
+  "summary": "Cinematic product videos built from the real product UI with Remotion: shot recipe cards, beat sync, sound design and frame QA.",
+  "source": {
+    "url": "https://github.com/Vincentwei1021/video-shotcraft",
+    "repo": "Vincentwei1021/video-shotcraft",
+    "license": "Apache-2.0",
+    "maintainer": "Vincentwei1021",
+    "trust": "community",
+    "verified": "2026-12-02"
+  },
+  "stages": [
+    "launch"
+  ],
+  "invoke": "model",
+  "command": "/video-shotcraft",
+  "use_when": [
+    "Launch videos, feature announcements and product demos that need a polished, motion-driven result",
+    "The product has a working web or desktop UI to capture"
+  ],
+  "avoid_when": [
+    "A quick screen recording or walkthrough is enough",
+    "The product has no UI yet",
+    "Low-core machines with no time for rendering"
+  ],
+  "install": {
+    "claude-code": {
+      "recommended": true,
+      "commands": [
+        "npx skills add Vincentwei1021/video-shotcraft -a claude-code"
+      ]
+    },
+    "codex": {
+      "recommended": true,
+      "commands": [
+        "npx skills add Vincentwei1021/video-shotcraft -a codex"
+      ]
+    }
+  },
+  "detect": {
+    "skills": [
+      "video-shotcraft"
+    ]
+  },
+  "requires": [
+    "Node.js and npm",
+    "ffmpeg and ffprobe",
+    "Puppeteer for page capture (installed on demand)",
+    "Remotion downloads its own headless Chrome on first render"
+  ],
+  "conflicts": [
+    "Remotion's own licence requires a paid company licence for larger companies; check before commercial use."
+  ],
+  "outputs": "An MP4, the editable Remotion project, and optional Motion Workbench and JianYing exports.",
+  "alternatives": [
+    "marketingskills/video"
+  ],
+  "notes": [
+    "Large skill (124 shot cards, demos, sound tools); install only when a video is actually planned.",
+    "Freesound effects keep their own licences; keep the credits manifest."
+  ]
+}

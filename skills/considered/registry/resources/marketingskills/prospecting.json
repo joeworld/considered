@@ -1,0 +1,23 @@
+{
+  "collection": "marketingskills",
+  "kind": "skill",
+  "id": "marketingskills/prospecting",
+  "invoke": "model",
+  "stages": [
+    "launch"
+  ],
+  "summary": "Finds and qualifies prospects using buying signals, enrichment and verification.",
+  "use_when": [
+    "Outbound needs a target list"
+  ],
+  "context": {
+    "reads": [
+      ".agents/product-marketing.md"
+    ]
+  },
+  "requires": [
+    "marketingskills/product-marketing"
+  ],
+  "skill": "prospecting",
+  "command": "/prospecting"
+}

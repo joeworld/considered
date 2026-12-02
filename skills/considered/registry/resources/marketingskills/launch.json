@@ -1,0 +1,24 @@
+{
+  "collection": "marketingskills",
+  "kind": "skill",
+  "id": "marketingskills/launch",
+  "invoke": "model",
+  "stages": [
+    "launch"
+  ],
+  "summary": "Product and feature launches: Product Hunt, betas, waitlists, release notes, launch checklists.",
+  "use_when": [
+    "Planning a launch or announcement",
+    "Deciding whether it is ready and when to announce"
+  ],
+  "context": {
+    "reads": [
+      ".agents/product-marketing.md"
+    ]
+  },
+  "requires": [
+    "marketingskills/product-marketing"
+  ],
+  "skill": "launch",
+  "command": "/launch"
+}

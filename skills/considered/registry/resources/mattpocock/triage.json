@@ -1,0 +1,19 @@
+{
+  "collection": "mattpocock",
+  "kind": "skill",
+  "id": "mattpocock/triage",
+  "invoke": "user",
+  "stages": [
+    "build",
+    "launch"
+  ],
+  "summary": "Moves issues and external PRs through triage states and writes agent-ready briefs.",
+  "use_when": [
+    "An issue backlog needs sorting, especially after launch"
+  ],
+  "requires": [
+    "mattpocock/setup-matt-pocock-skills"
+  ],
+  "command": "/triage",
+  "skill": "triage"
+}

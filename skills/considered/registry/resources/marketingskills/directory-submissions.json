@@ -1,0 +1,23 @@
+{
+  "collection": "marketingskills",
+  "kind": "skill",
+  "id": "marketingskills/directory-submissions",
+  "invoke": "model",
+  "stages": [
+    "launch"
+  ],
+  "summary": "Listings in startup, SaaS, AI, MCP and review directories with a submission tracker.",
+  "use_when": [
+    "Launching a product that fits directory audiences"
+  ],
+  "context": {
+    "reads": [
+      ".agents/product-marketing.md"
+    ]
+  },
+  "requires": [
+    "marketingskills/product-marketing"
+  ],
+  "skill": "directory-submissions",
+  "command": "/directory-submissions"
+}

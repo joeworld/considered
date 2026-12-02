@@ -1,0 +1,23 @@
+{
+  "collection": "marketingskills",
+  "kind": "skill",
+  "id": "marketingskills/community-marketing",
+  "invoke": "model",
+  "stages": [
+    "launch"
+  ],
+  "summary": "Building and growing an online community.",
+  "use_when": [
+    "The audience benefits from talking to each other"
+  ],
+  "context": {
+    "reads": [
+      ".agents/product-marketing.md"
+    ]
+  },
+  "requires": [
+    "marketingskills/product-marketing"
+  ],
+  "skill": "community-marketing",
+  "command": "/community-marketing"
+}

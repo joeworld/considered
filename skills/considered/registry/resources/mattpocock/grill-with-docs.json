@@ -1,0 +1,34 @@
+{
+  "collection": "mattpocock",
+  "kind": "skill",
+  "id": "mattpocock/grill-with-docs",
+  "invoke": "user",
+  "stages": [
+    "requirements",
+    "problem"
+  ],
+  "summary": "Relentless interview about a plan that also writes GLOSSARY.md and ADRs as decisions land.",
+  "use_when": [
+    "Before building a new feature or product in a codebase",
+    "Scope, vocabulary or trade-offs are fuzzy and the user wants to be questioned"
+  ],
+  "avoid_when": [
+    "The plan is already agreed and written down",
+    "Non-code plans (use grill-me)"
+  ],
+  "context": {
+    "reads": [
+      "GLOSSARY.md",
+      "docs/adr/"
+    ],
+    "writes": [
+      "GLOSSARY.md",
+      "docs/adr/"
+    ]
+  },
+  "requires": [
+    "mattpocock/setup-matt-pocock-skills"
+  ],
+  "command": "/grill-with-docs",
+  "skill": "grill-with-docs"
+}

@@ -1,0 +1,16 @@
+{
+  "collection": "mattpocock",
+  "kind": "skill",
+  "id": "mattpocock/to-questionnaire",
+  "invoke": "user",
+  "stages": [
+    "problem",
+    "requirements"
+  ],
+  "summary": "Turns a decision the user cannot answer alone into a questionnaire for the person who can.",
+  "use_when": [
+    "An open question needs a stakeholder, client or domain expert"
+  ],
+  "command": "/to-questionnaire",
+  "skill": "to-questionnaire"
+}

@@ -1,0 +1,26 @@
+{
+  "collection": "mattpocock",
+  "kind": "skill",
+  "id": "mattpocock/to-spec",
+  "invoke": "user",
+  "stages": [
+    "requirements"
+  ],
+  "summary": "Turns the current conversation into a spec on the configured tracker, without another interview.",
+  "use_when": [
+    "After a grilling session, to capture what was agreed"
+  ],
+  "avoid_when": [
+    "Nothing has been discussed yet (grill first)"
+  ],
+  "context": {
+    "writes": [
+      "issue tracker or docs/specs/"
+    ]
+  },
+  "requires": [
+    "mattpocock/setup-matt-pocock-skills"
+  ],
+  "command": "/to-spec",
+  "skill": "to-spec"
+}

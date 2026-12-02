@@ -1,0 +1,41 @@
+{
+  "id": "lottie",
+  "name": "Lottie",
+  "kind": "library",
+  "summary": "Plays animations exported from After Effects as JSON or dotLottie.",
+  "source": {
+    "url": "https://lottiefiles.com/",
+    "license": "MIT",
+    "maintainer": "Lottie",
+    "trust": "established",
+    "verified": "2026-12-02"
+  },
+  "stages": [
+    "design-system",
+    "build"
+  ],
+  "invoke": "n/a",
+  "use_when": [
+    "Existing Lottie files from a designer or a library need to play"
+  ],
+  "avoid_when": [
+    "New interactive work (Rive is more capable and smaller)"
+  ],
+  "install": {
+    "other": {
+      "commands": [
+        "npm install @lottiefiles/dotlottie-react"
+      ]
+    }
+  },
+  "detect": {
+    "packages": [
+      "lottie-react",
+      "lottie-web",
+      "@lottiefiles/dotlottie-react"
+    ]
+  },
+  "alternatives": [
+    "rive"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "vercel-web-design-guidelines",
+  "name": "Web Design Guidelines (Vercel)",
+  "kind": "skill",
+  "summary": "Reviews UI code against Vercel's Web Interface Guidelines: accessibility, focus, forms, motion, performance details.",
+  "source": {
+    "url": "https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines",
+    "repo": "vercel-labs/agent-skills",
+    "license": "MIT",
+    "maintainer": "Vercel",
+    "trust": "vendor",
+    "verified": "2026-12-02"
+  },
+  "stages": [
+    "verify",
+    "design-system"
+  ],
+  "invoke": "model",
+  "command": "/web-design-guidelines",
+  "use_when": [
+    "Reviewing UI code before merge or release",
+    "The UI gate at product profile and above"
+  ],
+  "avoid_when": [
+    "Native mobile apps"
+  ],
+  "install": {
+    "claude-code": {
+      "recommended": true,
+      "commands": [
+        "npx skills add vercel-labs/agent-skills --skill web-design-guidelines -a claude-code"
+      ]
+    },
+    "codex": {
+      "recommended": true,
+      "commands": [
+        "npx skills add vercel-labs/agent-skills --skill web-design-guidelines -a codex"
+      ]
+    }
+  },
+  "detect": {
+    "skills": [
+      "web-design-guidelines"
+    ]
+  },
+  "outputs": "A list of guideline violations with file locations."
+}

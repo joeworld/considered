@@ -1,0 +1,25 @@
+{
+  "collection": "marketingskills",
+  "kind": "skill",
+  "id": "marketingskills/competitor-profiling",
+  "invoke": "model",
+  "stages": [
+    "problem",
+    "position"
+  ],
+  "summary": "Dated competitor profiles: positioning, pricing, features, reviews, with observed facts kept apart from inference.",
+  "use_when": [
+    "Current alternatives are other products",
+    "Before positioning or pricing"
+  ],
+  "context": {
+    "reads": [
+      ".agents/product-marketing.md"
+    ]
+  },
+  "requires": [
+    "marketingskills/product-marketing"
+  ],
+  "skill": "competitor-profiling",
+  "command": "/competitor-profiling"
+}

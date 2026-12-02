@@ -1,0 +1,21 @@
+{
+  "collection": "mattpocock",
+  "kind": "skill",
+  "id": "mattpocock/implement-spec",
+  "invoke": "user",
+  "stages": [
+    "build"
+  ],
+  "summary": "Implements a whole spec on one integration branch, running implementer subagents across ready tickets in parallel.",
+  "use_when": [
+    "A large spec broken into tickets, in a client that supports subagents"
+  ],
+  "avoid_when": [
+    "Small changes; clients without subagents"
+  ],
+  "requires": [
+    "mattpocock/setup-matt-pocock-skills"
+  ],
+  "command": "/implement-spec",
+  "skill": "implement-spec"
+}

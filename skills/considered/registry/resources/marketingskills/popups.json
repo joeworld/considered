@@ -1,0 +1,23 @@
+{
+  "collection": "marketingskills",
+  "kind": "skill",
+  "id": "marketingskills/popups",
+  "invoke": "model",
+  "stages": [
+    "launch"
+  ],
+  "summary": "Popups, modals, slide-ins and banners: whether they help or annoy, and when to show them.",
+  "use_when": [
+    "Considering email capture or announcements on the site"
+  ],
+  "context": {
+    "reads": [
+      ".agents/product-marketing.md"
+    ]
+  },
+  "requires": [
+    "marketingskills/product-marketing"
+  ],
+  "skill": "popups",
+  "command": "/popups"
+}

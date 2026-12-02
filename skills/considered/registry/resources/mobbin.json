@@ -1,0 +1,33 @@
+{
+  "id": "mobbin",
+  "name": "Mobbin",
+  "kind": "design-platform",
+  "summary": "Large library of real app and web screens and complete user flows from shipped products.",
+  "source": {
+    "url": "https://mobbin.com/",
+    "license": "Proprietary service",
+    "maintainer": "Mobbin",
+    "trust": "vendor",
+    "verified": "2026-12-02"
+  },
+  "stages": [
+    "design-research"
+  ],
+  "invoke": "n/a",
+  "use_when": [
+    "Designing a flow (onboarding, checkout, settings, search, paywall) and wanting to see how established products handle it",
+    "Mobile apps"
+  ],
+  "avoid_when": [
+    "Marketing-site visual style (Refero suits that better)"
+  ],
+  "requires": [
+    "A browser; an account for full access (check current plans)",
+    "The user's consent before opening it"
+  ],
+  "outputs": "Links or screenshots the user selects, which the agent analyses into principles in DESIGN.md.",
+  "notes": [
+    "Search by flow or screen type, then compare three or four products side by side.",
+    "Store links and extracted principles in the repo, not the platform's images."
+  ]
+}

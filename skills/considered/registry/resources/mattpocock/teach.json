@@ -1,0 +1,15 @@
+{
+  "collection": "mattpocock",
+  "kind": "skill",
+  "id": "mattpocock/teach",
+  "invoke": "user",
+  "stages": [
+    "discover"
+  ],
+  "summary": "Teaches the user a concept over several sessions using the workspace as state.",
+  "use_when": [
+    "The user wants to learn a technology the project depends on"
+  ],
+  "command": "/teach",
+  "skill": "teach"
+}

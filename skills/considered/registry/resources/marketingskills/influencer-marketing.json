@@ -1,0 +1,23 @@
+{
+  "collection": "marketingskills",
+  "kind": "skill",
+  "id": "marketingskills/influencer-marketing",
+  "invoke": "model",
+  "stages": [
+    "launch"
+  ],
+  "summary": "Creator, influencer and sponsorship partnerships, including disclosure rules.",
+  "use_when": [
+    "The audience follows creators who could feature the product"
+  ],
+  "context": {
+    "reads": [
+      ".agents/product-marketing.md"
+    ]
+  },
+  "requires": [
+    "marketingskills/product-marketing"
+  ],
+  "skill": "influencer-marketing",
+  "command": "/influencer-marketing"
+}

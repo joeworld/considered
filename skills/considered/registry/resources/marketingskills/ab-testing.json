@@ -1,0 +1,26 @@
+{
+  "collection": "marketingskills",
+  "kind": "skill",
+  "id": "marketingskills/ab-testing",
+  "invoke": "model",
+  "stages": [
+    "launch"
+  ],
+  "summary": "Plans, runs and reads A/B tests: sample size, duration, significance, backlog.",
+  "use_when": [
+    "Enough traffic to test and a specific hypothesis"
+  ],
+  "avoid_when": [
+    "Low-traffic early products"
+  ],
+  "context": {
+    "reads": [
+      ".agents/product-marketing.md"
+    ]
+  },
+  "requires": [
+    "marketingskills/product-marketing"
+  ],
+  "skill": "ab-testing",
+  "command": "/ab-testing"
+}
