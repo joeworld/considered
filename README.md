@@ -133,7 +133,7 @@ The `SKILL.md` an agent loads on invocation is under 100 lines. It routes to one
 
 ## Evaluations
 
-`evals/evals.json` holds ten scenarios with fixture projects: a new idea, a generic landing page, resuming in a different agent after a teammate changed the scope, a narrow library question, a hackathon, a prompt injection hidden in a design reference, a secret pasted into chat, a reversed architecture decision, precise skill selection, and a specialist that cannot be installed. [evals/README.md](evals/README.md) explains how to run them and records the latest results. `node --test tests/` covers the helper script.
+`evals/evals.json` holds ten scenarios with fixture projects: a new idea, a generic landing page, resuming in a different agent after a teammate changed the scope, a narrow library question, a hackathon, a prompt injection hidden in a design reference, a secret pasted into chat, a reversed architecture decision, precise skill selection, and a specialist that cannot be installed. [evals/README.md](evals/README.md) explains how to run them and records the latest results. `node --test tests/considered.test.mjs` covers the helper script.
 
 ## Examples
 

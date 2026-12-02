@@ -14,7 +14,7 @@ Considered is an Agent Skill that orchestrates product development. The skill is
 | --- | --- |
 | `node skills/considered/scripts/considered.mjs check` | Validates every card, `SKILL.md` and that `INDEX.md` is current. CI runs it. |
 | `node skills/considered/scripts/considered.mjs index` | Regenerates `registry/INDEX.md` after card changes |
-| `node --test tests/` | Unit tests for the helper script |
+| `node --test tests/considered.test.mjs` | Unit tests for the helper script |
 | `node evals/setup.mjs <fixture> <dir>` | Prepares an eval workspace |
 
 Run `check` and the tests before saying work is done.

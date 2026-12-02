@@ -27,7 +27,7 @@ node skills/considered/scripts/considered.mjs check
 ```
 
 ```bash
-node --test tests/
+node --test tests/considered.test.mjs
 ```
 
 and open a pull request.
