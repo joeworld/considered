@@ -220,6 +220,14 @@ test("drift explains when there is no baseline", () => {
   assert.match(lib.drift(dir).error, /no last_commit/);
 });
 
+test("CLI runs when the skill folder is reached through a symlink", () => {
+  const dir = tmp();
+  const link = path.join(dir, "considered");
+  fs.symlinkSync(SKILL, link, "dir");
+  const out = execFileSync("node", [path.join(link, "scripts", "considered.mjs"), "list", "--stage", "verify"], { encoding: "utf8" });
+  assert.match(out, /playwright/);
+});
+
 test("CLI runs end to end", () => {
   const out = execFileSync("node", [SCRIPT, "list", "--stage", "design-research"], { encoding: "utf8" });
   assert.match(out, /mobbin/);
